@@ -1,0 +1,6 @@
+.metadata/
+.settings/
+target/
+bin/
+.DS_Store
+Thumbs.db
