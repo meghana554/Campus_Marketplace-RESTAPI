@@ -1,5 +1,7 @@
 package com.campus.request;
 
+import org.springframework.web.multipart.MultipartFile;
+
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import lombok.AllArgsConstructor;
@@ -20,6 +22,6 @@ public class ProfileRequest {
 
     private String address;
 
-    private String profileImage;
+    private MultipartFile profileImage;
 
 }

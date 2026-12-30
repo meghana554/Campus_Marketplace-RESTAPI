@@ -32,11 +32,11 @@ public class Profile {
 	
 	private String profileImage;
 	
-    @Column(nullable = false, unique = true)
-	private Integer userId;
+//    @Column(nullable = false, unique = true)
+//	private Integer userId;
 	
-//	@OneToOne(fetch = FetchType.LAZY)
-//    @JoinColumn(name = "user_id", nullable = false, unique = true)
-//    private User user;
+	@OneToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "user_id", nullable = false, unique = true)
+    private User user;
 
 }

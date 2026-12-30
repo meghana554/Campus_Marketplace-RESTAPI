@@ -8,6 +8,6 @@ import com.campus.entity.Profile;
 
 public interface ProfileRepo extends JpaRepository<Profile, Integer> {
 	
-	Optional<Profile> findByUserId(Integer userId);
+	Optional<Profile> findByUser_UserId(Integer userId);
 
 }

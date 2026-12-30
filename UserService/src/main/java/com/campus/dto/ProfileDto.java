@@ -1,5 +1,7 @@
 package com.campus.dto;
 
+import com.campus.enumm.Role;
+
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -20,5 +22,12 @@ public class ProfileDto {
     private String profileImage;
 
     private Integer userId;
+    
+    private String fullName;
+    
+    private String email;
+    
+    private Role role;
+    
 
 }

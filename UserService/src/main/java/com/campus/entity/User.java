@@ -46,8 +46,8 @@ public class User {
 	@Column(nullable = false)
 	private Role role=Role.STUDENT;
 	
-//    @OneToOne(mappedBy = "user", fetch = FetchType.LAZY)
-//    private Profile profile;
+    @OneToOne(mappedBy = "user", fetch = FetchType.LAZY)
+    private Profile profile;
 	
 	
 
